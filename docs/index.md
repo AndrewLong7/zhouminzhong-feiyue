@@ -57,7 +57,7 @@ hide:
 <a href="universities/清华大学/" class="fy-school-card">
   <span class="fy-school-card-name">清华大学</span>
   <span class="fy-school-card-count">已收录 2 人</span>
-  <span class="fy-school-card-major">机械工程 -> 自动化（转专业） · 电气工程及自动化</span>
+  <span class="fy-school-card-major">自动化 · 电气工程及自动化</span>
 </a>
 
 <a href="universities/电子科技大学/" class="fy-school-card">
@@ -206,10 +206,10 @@ hide:
     </div>
   </div>
   <div class="fy-case-card-body">
-    <div class="fy-case-card-school">清华大学 · 机械工程 -> 自动化（转专业）</div>
+    <div class="fy-case-card-school">清华大学 · 自动化</div>
     <div class="fy-case-card-major-score">高考 687 分 · 全省第 61 名</div>
     <div class="fy-case-card-summary">
-      "不要怕走弯路，但在做决定之前，请先把能看的路都认真看一遍。选择之后，也不要反复美化那些没有走上的路；把脚下这条路走深、走稳，本身就是一种很重要的能力。"
+      "世界很大，容错率很高，大胆去闯。"
     </div>
   </div>
   <div class="fy-case-card-tags">
@@ -455,74 +455,3 @@ hide:
 </div>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

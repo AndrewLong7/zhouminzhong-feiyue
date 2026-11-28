@@ -194,7 +194,7 @@ def parse_case_file(md_path: Path) -> dict | None:
         "year": year,
         "group": sanitize_text(parse_group(info.get("选科组合", ""))),
         "school": sanitize_text(school),
-        "major": sanitize_text(info.get("录取专业", "")),
+        "major": sanitize_text(str(fm.get("card_major") or info.get("录取专业", ""))),
         "score": parse_number(info.get("高考分数", "")),
         "rank": parse_number(info.get("全省位次", "")),
         "city": sanitize_text(info.get("所在城市", "")),
