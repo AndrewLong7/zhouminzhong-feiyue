@@ -36,7 +36,7 @@ description: 按大学浏览州民中校友的升学案例。
 <a href="../universities/清华大学/" class="fy-school-card">
   <span class="fy-school-card-name">清华大学</span>
   <span class="fy-school-card-count">已收录 2 人</span>
-  <span class="fy-school-card-major">机械工程 -> 自动化（转专业） · 电气工程及自动化</span>
+  <span class="fy-school-card-major">自动化 · 电气工程及自动化</span>
 </a>
 
 <a href="../universities/电子科技大学/" class="fy-school-card">
@@ -543,75 +543,3 @@ description: 按大学浏览州民中校友的升学案例。
 ---
 
 > 📢 **你去的大学不在这里？** 欢迎投稿，让更多学弟学妹看到你的学校！[立即投稿 →](../contribute.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
